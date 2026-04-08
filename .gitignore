@@ -1,0 +1,46 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Excel / CSV / generated reports
+reports/csv/
+reports/pivot/
+reports/charts/
+reports/screenshots/
+reports/*.txt
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter / testing cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Playwright artifacts if you add them later
+playwright-report/
+test-results/
+trace.zip
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
